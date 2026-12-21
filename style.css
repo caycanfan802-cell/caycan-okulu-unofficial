@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #FFF8E1 0%, #E3F2FD 100%);
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(90deg, #FFD700, #FF6B35);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h1 {
+    font-family: 'Comic Neue', cursive;
+    font-size: 1.8rem;
+    color: #1A237E;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1A237E;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #FF1744;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 4rem 2rem;
+    min-height: 70vh;
+    background: linear-gradient(rgba(255,215,0,0.1), rgba(30,144,255,0.1));
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    color: #1A237E;
+    margin-bottom: 1rem;
+    font-family: 'Comic Neue', cursive;
+}
+
+.slogan {
+    font-size: 1.5rem;
+    color: #FF6B35;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    display: inline-block;
+    background: #FF6B35;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 700;
+    margin-top: 1rem;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+    background: #FF1744;
+    transform: scale(1.05);
+}
+
+.youtube-btn {
+    background: #FF0000;
+}
+
+.hero-visual {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.tea-cup {
+    font-size: 8rem;
+    animation: bounce 2s infinite;
+}
+
+.floating {
+    position: absolute;
+    font-size: 3rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.delay { animation-delay: 1s; top: 50px; right: 20px; }
+.delay2 { animation-delay: 2s; bottom: 20px; left: 30px; }
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-30px) rotate(10deg); }
+}
+
+section {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #1A237E;
+    margin-bottom: 2rem;
+    font-family: 'Comic Neue', cursive;
+}
+
+.about-grid, .char-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card, .char-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover, .char-card:hover {
+    transform: translateY(-10px);
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+    border-radius: 8px;
+}
+
+.char-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #FFD700;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.episode-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.episode {
+    background: #FFF3E0;
+    padding: 1.5rem;
+    border-radius: 15px;
+    border-left: 5px solid #FF6B35;
+}
+
+.contact {
+    text-align: center;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.social a {
+    background: #1E90FF;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 0.8rem;
+    border: 2px solid #FFD700;
+    border-radius: 10px;
+    font-family: inherit;
+}
+
+.contact-form button {
+    background: #4CAF50;
+    border: none;
+    cursor: pointer;
+}
+
+.note, .disclaimer {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 1rem;
+}
+
+footer {
+    background: #1A237E;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: #FFD700;
+        padding: 1rem;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+}
